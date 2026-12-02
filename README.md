@@ -86,12 +86,13 @@ Everything below is MIT-licensed and built to be genuinely useful, not demo-ware
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare" />
 </p>
 
-## Stats
+## By the numbers
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrRandom-0&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="Ram's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrRandom-0&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Top languages" />
+  <img src="assets/numbers.svg" alt="By the numbers: 10 public repositories, 9 open-source projects, 99 free tools curated, 3 products under Reaxton" width="100%" />
 </p>
+
+<em>Snapshot, December 2026 — counted from the public repos above, not a vanity feed.</em>
 
 ---
 
