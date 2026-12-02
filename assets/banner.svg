@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ram Chauhan — Solo builder and founder of Reaxton">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#052C26"/>
+      <stop offset="1" stop-color="#0B4A3C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.05" r="0.95">
+      <stop offset="0" stop-color="#2ED3B7" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#2ED3B7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <!-- decorative play outlines -->
+  <path d="M 1032 58 L 1162 160 L 1032 262 Z" fill="none" stroke="#2ED3B7" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M 972 96 L 1072 160 L 972 224 Z" fill="none" stroke="#B5E048" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- brand mark: lime R with teal play cut -->
+  <text x="66" y="222" font-family="Arial, Helvetica, sans-serif" font-size="176" font-weight="900" fill="#B5E048">R</text>
+  <path d="M 152 168 L 206 199 L 152 230 Z" fill="#2ED3B7"/>
+
+  <!-- headline -->
+  <text x="292" y="126" font-family="Arial, Helvetica, sans-serif" font-size="63" font-weight="800" letter-spacing="1" fill="#FFFFFF">RAM CHAUHAN</text>
+  <text x="294" y="172" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#B5E048">Solo builder &#183; Founder of Reaxton</text>
+  <text x="294" y="218" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#D7EFE7">I build products people use every day &#8212; and open-source</text>
+  <text x="294" y="250" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#D7EFE7">tools that respect the people who use them.</text>
+
+  <!-- baseline -->
+  <rect x="0" y="312" width="1200" height="8" fill="#B5E048"/>
+</svg>
